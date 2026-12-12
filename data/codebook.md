@@ -1,6 +1,6 @@
 # Codebook: derived analytical dataset
 
-Farooq Z, Semenza JC. *Spatial diffusion and climatic suitability shape West Nile virus invasion risk across Europe.* Repository release `v2-revision`.
+Farooq Z, Semenza JC. *Spatial diffusion and climatic suitability in West Nile virus invasion across Europe, 2006–2026: a longitudinal ecological cohort study.* Lancet Reg Health Eur 2027; 73: 101960. https://doi.org/10.1016/j.lanepe.2026.101960
 
 ------------------------------------------------------------------------
 

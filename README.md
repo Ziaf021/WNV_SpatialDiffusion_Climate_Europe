@@ -1,4 +1,4 @@
-# Spatial diffusion and climatic suitability in West Nile virus invasion across Europe, 2006–2026: an ecological cohort study using Cox proportional hazards modelling
+# Spatial diffusion and climatic suitability in West Nile virus invasion across Europe, 2006–2026
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![R version](https://img.shields.io/badge/R-%3E%3D4.5.0-blue.svg)](https://cran.r-project.org/)
@@ -6,7 +6,7 @@
 **Authors:** Zia Farooq, Jan C. Semenza\
 **Affiliations:** Department of Epidemiology and Global Health, Umeå University, Umeå, Sweden (ZF, JCS); Heidelberg Institute of Global Health, University of Heidelberg, Heidelberg, Germany (JCS)\
 **Contact:** [zia.farooq@umu.se](mailto:zia.farooq@umu.se)\
-**Manuscript status:** revised version under review at *The Lancet Regional Health – Europe* (September 2026)
+**Published:** Farooq Z, Semenza JC. Spatial diffusion and climatic suitability in West Nile virus invasion across Europe, 2006–2026: a longitudinal ecological cohort study. *Lancet Reg Health Eur* 2027; 73: 101960. <https://doi.org/10.1016/j.lanepe.2026.101960> (open access, CC BY 4.0)
 
 ------------------------------------------------------------------------
 
@@ -207,7 +207,7 @@ Output file names from `04`, `05` and `06` keep the analysis numbering used whil
 
 ## Citation
 
-Farooq Z, Semenza JC. Spatial diffusion and climatic suitability shape West Nile virus invasion risk across Europe. Under review, 2026.
+Farooq Z, Semenza JC. Spatial diffusion and climatic suitability in West Nile virus invasion across Europe, 2006–2026: a longitudinal ecological cohort study. *Lancet Reg Health Eur* 2027; 73: 101960. <https://doi.org/10.1016/j.lanepe.2026.101960>
 
 Code and data: Farooq Z, Semenza JC. WNV_SpatialDiffusion_Climate_Europe, release `v2-revision` (2026). <https://github.com/Ziaf021/WNV_SpatialDiffusion_Climate_Europe>
 
